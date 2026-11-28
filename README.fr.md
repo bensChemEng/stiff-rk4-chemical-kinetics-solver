@@ -2,6 +2,14 @@
 
 # Solveur numérique RK4 pour les équations différentielles ordinaires (EDO) raides et non raides de la cinétique chimique
 
+## Contenu
+
+- [Aperçu](#aperçu)
+- [Méthode](#méthode)
+- [Résultats](#résultats)
+- [Outils](#outils)
+- [Compétences](#compétences)
+
 ## Aperçu
 Un solveur numérique en Python utilisant la méthode de Runge-Kutta d'ordre 4 (RK4) pour intégrer des systèmes d'équations différentielles ordinaires (EDO) régissant la cinétique chimique. Il est appliqué au mécanisme réduit de Westbrook-Dryer pour la combustion du méthane, avec une structure modulaire permettant de définir des systèmes d'EDO personnalisés et de les résoudre avec le même moteur RK4.
 
