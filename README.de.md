@@ -31,5 +31,8 @@ Ein Python-basierter numerischer Löser, der das Runge-Kutta-Verfahren 4. Ordnun
   <img src="images/Custom_chemical_reaction_ODE_mechanism_solved_used_the_RK4_solver.png.png" alt="Benutzerdefinierter chemischer Reaktionsmechanismus als DGL-System, gelöst mit dem RK4-Löser" width="600">
 </p>
 
+## Tools
+Python - VSCode
+
 ## Kompetenzen
 Python · Numerische Methoden · Steife chemische Kinetik · Verbrennungsmodellierung · Wissenschaftliches Rechnen
