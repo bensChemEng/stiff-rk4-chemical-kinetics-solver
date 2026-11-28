@@ -2,6 +2,14 @@
 
 # Numerischer RK4-Löser für steife und nicht-steife gewöhnliche Differentialgleichungen der chemischen Kinetik
 
+## Inhalt
+
+- [Übersicht](#übersicht)
+- [Methode](#methode)
+- [Ergebnisse](#ergebnisse)
+- [Tools](#tools)
+- [Fähigkeiten](#fähigkeiten)
+
 ## Übersicht
 Ein Python-basierter numerischer Löser, der das Runge-Kutta-Verfahren 4. Ordnung (RK4) verwendet, um Systeme gewöhnlicher Differentialgleichungen (DGL) zu integrieren, die die chemische Kinetik beschreiben. Er wird auf den reduzierten Westbrook-Dryer-Mechanismus für die Methanverbrennung angewendet und ist modular aufgebaut, sodass benutzerdefinierte DGL-Systeme definiert und mit demselben RK4-Kern gelöst werden können.
 
