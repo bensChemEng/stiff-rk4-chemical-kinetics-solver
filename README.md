@@ -2,6 +2,14 @@
 
 # RK4 Numerical Solver for Stiff and non-Stiff Chemical Kinetics ODEs
 
+## Contents
+
+- [Overview](#overview)
+- [Method](#method)
+- [Results](#results)
+- [Tools](#tools)
+- [Skills](#skills)
+
 ## Overview
 A Python-based numerical solver using the 4th-order Runge-Kutta (RK4) method 
 to integrate systems of ordinary differential equations governing chemical 
@@ -26,6 +34,9 @@ defined and solved using the same RK4 engine.
 <p align="center">
   <img src="images/Custom_chemical_reaction_ODE_mechanism_solved_used_the_RK4_solver.png.png" alt="Custom chemical reaction ODE mechanism solved using the RK4 solver" width="600">
 </p>
+
+## Tools
+Python - VSCode
 
 ## Skills
 Python · Numerical Methods · Stiff Chemical Kinetics · Combustion Modeling · Scientific Computing
