@@ -31,5 +31,9 @@ Un solveur numérique en Python utilisant la méthode de Runge-Kutta d'ordre 4 (
   <img src="images/Custom_chemical_reaction_ODE_mechanism_solved_used_the_RK4_solver.png.png" alt="Mécanisme réactionnel chimique personnalisé sous forme d'EDO, résolu avec le solveur RK4" width="600">
 </p>
 
+
+## Outils
+Python - VSCode
+
 ## Compétences
 Python · Méthodes numériques · Cinétique chimique raide · Modélisation de la combustion · Calcul scientifique
